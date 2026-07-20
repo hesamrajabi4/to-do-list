@@ -1,0 +1,7 @@
+<div class="kol">
+    <input [class.error]="namayServic.typ" [(ngModel)]="namayServic.typ" placeholder="phone number/email">
+    <div>
+        <input [class.error]="namayServic.me" [(ngModel)]="namayServic.me" placeholder="your name">
+    </div>
+    <div><button [disabled]="namayServic.typ==''||namayServic.me=='' " (click)="go()">login</button>
+    </div>

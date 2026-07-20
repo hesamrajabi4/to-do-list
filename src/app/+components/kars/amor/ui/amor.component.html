@@ -1,0 +1,27 @@
+<div class="ham">
+
+    <div class="baner">daylino</div>
+    @if ( namayServic.faaliat!=0) {
+    <div class="ealan">{{namayServic.ea}}</div>
+    }
+
+    <div class="lin">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+        <i routerLink="/natige" class="material-icons">cloud</i>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+        <i routerLink="/tarikh" class="glyphicon glyphicon-user"> </i>
+    </div>
+
+    <div class="ka">
+        <div>works number : {{namayServic.faaliat}} </div>
+        <input [(ngModel)]=" namayServic.inputText" type="text" placeholder="what do today">
+
+        <div class="but">
+            <button (click)="anjam()" class="ente">enter</button>
+            <button (click)="ghalat(0)" class="delete">delete</button>
+        </div>
+    </div>
+</div>
+<router-outlet></router-outlet>

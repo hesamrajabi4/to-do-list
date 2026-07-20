@@ -1,0 +1,27 @@
+<div class="ko">
+    <div class="ado">
+        <div class="prof">your name : {{namayServic.me}}</div>
+        ||
+        <div routerLink="/amor" class="prof">your email : {{namayServic.typ}}</div>
+    </div>
+
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+    <i routerLink="/amor" class="glyphicon glyphicon-remove"></i>
+    <div class="darsad">
+        <div class="dosa">
+            <div [class.dd]="namayServic.gha>=0&&namayServic.dor>namayServic.gha"
+                [class.ss]="namayServic.dor>=1&&namayServic.gha>namayServic.dor"
+                [class.mm]="namayServic.dor==namayServic.gha" [class.hh]="namayServic.gha==0&&namayServic.dor>=1"
+                class="doro"></div>
+            <div [class.s]="namayServic.dor>=1&&namayServic.gha>namayServic.dor"
+                [class.d]="namayServic.gha>=1&&namayServic.dor>namayServic.gha"
+                [class.m]="namayServic.dor==namayServic.gha" [class.h]=" namayServic.dor==0&&namayServic.gha>=1"
+                class="ghal"></div>
+        </div>
+        this is percentage for works %
+        <div class="fa">
+            <div><span class="red"></span>= success</div>
+            <span class="green"></span>= failure
+        </div>
+    </div>
+</div>

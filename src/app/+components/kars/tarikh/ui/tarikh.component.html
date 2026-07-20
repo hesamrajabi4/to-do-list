@@ -1,0 +1,22 @@
+<div class="ham">
+    <div class="baner">daylino</div>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+    <i routerLink="/amor" class="glyphicon glyphicon-remove"></i>
+    <div class="ka">
+        <div class="tan">
+            <div class="nat">works : {{namayServic.faaliat}}</div>
+            <div class="nat">completed : {{namayServic.dor}}</div>
+            <div class="nat">not done : {{namayServic.gha}}</div>
+
+            @for (name of namayServic.karsList; track $index) {
+            <div class="darkhast ">
+                {{ name}}
+                <div class="ra">
+                    <div class="aa"><button (click)="com(0)" class="comp">completed</button></div>
+                    <div class="bb"><button (click)="na(0)" class="no">not done</button></div>
+
+                </div>
+            </div>
+            }
+        </div>
+    </div>
